@@ -34,4 +34,5 @@ Actions start from $FF and work their way down as they're added. These are the c
     NUM8   = $F6	;display a 1-byte number
     ATK    = $F5	;display attack name (ID)
     MAG    = $F4	;display magic name (ID)
-    STAT   = $F3	;mark that you specifically want to insert a stat (for stat values above ASCII space, ie 32 decimal)
+    STAT   = $F3	;mark that you specifically want to insert a stat
+                        ;(for stat values above ASCII space, ie 32 decimal)
